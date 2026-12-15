@@ -1,0 +1,3 @@
+# Optional: run the same circuit on Qiskit Aer instead of the built-in simulator
+qiskit>=1.0,<3
+qiskit-aer>=0.14

@@ -1,0 +1,4 @@
+# Core (needed for CLI, tests, evaluation, UI)
+numpy>=1.26
+matplotlib>=3.8
+streamlit>=1.30
