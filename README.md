@@ -11,16 +11,16 @@ ShorSim is a classical simulator of Shor's quantum factoring algorithm for small
 ## Screenshots
 
 Factorization result — N = 15 splits into 3 × 5 in one attempt, and verification passes.
+[View Factorization Result Screenshot](shors-algorithm-project/results/Scalingillustration.jpeg)
+![alt text](Factorization result.jpeg)
 
-![alt text](<Factorization result.jpeg>)
-
-![alt text](<Factorization result..jpeg>)
+![alt text](Factorization result..jpeg)
 
 Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
 
-![alt text](<Measurement histogram.jpeg>)
+![alt text](Measurement histogram.jpeg)
 
-![alt text](<Measurement histogram1.jpeg>)
+![alt text](Measurement histogram1.jpeg)
 
 Order-finding circuit — 12 qubits for N = 15: Hadamard layer, controlled modular multiplications, inverse QFT, measurement.
 
