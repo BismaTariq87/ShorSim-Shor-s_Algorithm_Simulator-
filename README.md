@@ -12,9 +12,9 @@ ShorSim is a classical simulator of Shor's quantum factoring algorithm for small
 
 Factorization result — N = 15 splits into 3 × 5 in one attempt, and verification passes.
 
-![alt text](<Factorization result-2.jpeg>)
+![alt text](<Factorization result.jpeg>)
 
-![alt text](<Factorization result.-1.jpeg>)
+![alt text](<Factorization result..jpeg>)
 
 Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
 
