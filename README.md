@@ -10,33 +10,30 @@ ShorSim is a classical simulator of Shor's quantum factoring algorithm for small
 
 ## Screenshots
 
-Measured results produced by `evaluation.py` and saved in `results/`.
+Factorization result — N = 15 splits into 3 × 5 in one attempt, and verification passes.
 
-**Evaluation summary** — success rate, mean attempts and simulation time for each N
+![alt text](<Factorization result-2.jpeg>)
 
-![Evaluation summary](results/evaluation_summary.png)
-
-**Effect of the number of shots**
-
-| N = 15 | N = 21 |
-|---|---|
-| ![Shots sweep for N = 15](results/shots_sweep_N15.png) | ![Shots sweep for N = 21](results/shots_sweep_N21.png) |
-
-![Factorization result — N = 15 splits into 3 × 5 in one attempt, and verification passes.](Factorization result-1.jpeg)
 ![alt text](<Factorization result.-1.jpeg>)
 
 Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
+
 ![alt text](<Measurement histogram.jpeg>)
+
 ![alt text](<Measurement histogram1.jpeg>)
 
 Order-finding circuit — 12 qubits for N = 15: Hadamard layer, controlled modular multiplications, inverse QFT, measurement.
+
 ![alt text](Order-findingcircuit.jpeg)
 
 Command-line output — same pipeline as the dashboard, showing saved evaluation from results/summary.csv with success rate and mean attempts.
+
 ![alt text](Command-lineoutput.jpeg)
+
 ![alt text](Command-lineoutput1.jpeg)
 
 Scaling illustration — classical GNFS vs Shor's algorithm: why large keys are currently safe, but migration still matters.
+
 ![alt text](Scalingillustration.jpeg)
 
 ## How it works
