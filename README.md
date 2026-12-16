@@ -16,10 +16,9 @@ Factorization result — N = 15 splits into 3 × 5 in one attempt, and verificat
 <details>
 <summary>Show Factorization Result (N = 15)</summary>
 
-![Factorization result](shors-algorithm-project/Factorization result.jpeg)
+![Factorization result](shors-algorithm-project/Factorization%20result.jpeg)
 
-![Factorization result](shors-algorithm-project/Factorization result..jpeg)
-
+![Factorization result additional](shors-algorithm-project/Factorization%20result..jpeg)
 </details>
 
 Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
@@ -27,9 +26,9 @@ Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
 <details>
 <summary>Show Measurement Histogram</summary>
 
-![Measurement histogram](shors-algorithm-project/Measurement histogram.jpeg)
+![Measurement histogram](shors-algorithm-project/Measurement%20histogram.jpeg)
 
-![Measurement histogram](shors-algorithm-project/Measurement histogram1.jpeg)
+![Measurement histogram 1](shors-algorithm-project/Measurement%20histogram1.jpeg)
 
 </details>
 
