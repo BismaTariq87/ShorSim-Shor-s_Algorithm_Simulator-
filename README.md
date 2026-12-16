@@ -22,8 +22,7 @@ Measured results produced by `evaluation.py` and saved in `results/`.
 |---|---|
 | ![Shots sweep for N = 15](results/shots_sweep_N15.png) | ![Shots sweep for N = 21](results/shots_sweep_N21.png) |
 
-Factorization result — N = 15 splits into 3 × 5 in one attempt, and verification passes.
-![alt text](<Factorization result-1.jpeg>)
+![Factorization result — N = 15 splits into 3 × 5 in one attempt, and verification passes.](Factorization result-1.jpeg)
 ![alt text](<Factorization result.-1.jpeg>)
 
 Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
