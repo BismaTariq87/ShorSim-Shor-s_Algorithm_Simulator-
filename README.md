@@ -12,36 +12,55 @@ ShorSim is a classical simulator of Shor's quantum factoring algorithm for small
 
 Factorization result — N = 15 splits into 3 × 5 in one attempt, and verification passes.
 
+
+<details>
+<summary>Show Factorization Result (N = 15)</summary>
+
+![Factorization result](shors-algorithm-project/Factorization result.jpeg)
+
+![Factorization result](shors-algorithm-project/Factorization result..jpeg)
+
+</details>
+
+Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
+
+<details>
+<summary>Show Measurement Histogram</summary>
+
+![Measurement histogram](shors-algorithm-project/Measurement histogram.jpeg)
+
+![Measurement histogram](shors-algorithm-project/Measurement histogram1.jpeg)
+
+</details>
+
+Order-finding circuit — 12 qubits for N = 15: Hadamard layer, controlled modular multiplications, inverse QFT, measurement.
+
+<details>
+<summary>Show Order-Finding Circuit</summary>
+
+![Order-finding circuit](shors-algorithm-project/Order-findingcircuit.jpeg)
+
+</details>
+
+Command-line output — same pipeline as the dashboard, showing saved evaluation from results/summary.csv with success rate and mean attempts.
+
+<details>
+<summary>Show Scaling Illustration</summary>
+
+![Command-line output](shors-algorithm-project/Command-lineoutput.jpeg)
+
+![Command-line output](shors-algorithm-project/Command-lineoutput1.jpeg)
+
+</details>
+
+Scaling illustration — classical GNFS vs Shor's algorithm: why large keys are currently safe, but migration still matters.
+
 <details>
 <summary>Show Scaling Illustration</summary>
 
 ![Scaling illustration](shors-algorithm-project/results/Scalingillustration.jpeg)
 
 </details>
-
-![alt text](Factorization result.jpeg)
-
-![alt text](Factorization result..jpeg)
-
-Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
-
-![alt text](Measurement histogram.jpeg)
-
-![alt text](Measurement histogram1.jpeg)
-
-Order-finding circuit — 12 qubits for N = 15: Hadamard layer, controlled modular multiplications, inverse QFT, measurement.
-
-![alt text](Order-findingcircuit.jpeg)
-
-Command-line output — same pipeline as the dashboard, showing saved evaluation from results/summary.csv with success rate and mean attempts.
-
-![alt text](Command-lineoutput.jpeg)
-
-![alt text](Command-lineoutput1.jpeg)
-
-Scaling illustration — classical GNFS vs Shor's algorithm: why large keys are currently safe, but migration still matters.
-
-![alt text](Scalingillustration.jpeg)
 
 ## How it works
 
