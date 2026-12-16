@@ -16,9 +16,10 @@ Factorization result — N = 15 splits into 3 × 5 in one attempt, and verificat
 <details>
 <summary>Show Factorization Result (N = 15)</summary>
 
-![Factorization result](shors-algorithm-project/Factorization%20result.jpeg)
+![Factorization result](shors-algorithm-project/results/Factorization%20result.jpeg)
 
-![Factorization result additional](shors-algorithm-project/Factorization%20result..jpeg)
+![Factorization result](shors-algorithm-project/results/Factorization%20result..jpeg)
+
 </details>
 
 Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
@@ -26,9 +27,9 @@ Measurement histogram — two equal peaks at s × 256 / 2, giving period r = 2.
 <details>
 <summary>Show Measurement Histogram</summary>
 
-![Measurement histogram](shors-algorithm-project/Measurement%20histogram.jpeg)
+![Measurement histogram](shors-algorithm-project/results/Measurement%20histogram.jpeg)
 
-![Measurement histogram 1](shors-algorithm-project/Measurement%20histogram1.jpeg)
+![Measurement histogram 1](shors-algorithm-project/results/Measurement%20histogram1.jpeg)
 
 </details>
 
@@ -37,18 +38,18 @@ Order-finding circuit — 12 qubits for N = 15: Hadamard layer, controlled modul
 <details>
 <summary>Show Order-Finding Circuit</summary>
 
-![Order-finding circuit](shors-algorithm-project/Order-findingcircuit.jpeg)
+![Order-finding circuit](shors-algorithm-project/results/Order-findingcircuit.jpeg)
 
 </details>
 
 Command-line output — same pipeline as the dashboard, showing saved evaluation from results/summary.csv with success rate and mean attempts.
 
 <details>
-<summary>Show Scaling Illustration</summary>
+<summary>Show Command-line output</summary>
 
-![Command-line output](shors-algorithm-project/Command-lineoutput.jpeg)
+![Command-line output](shors-algorithm-project/results/Command-lineoutput.jpeg)
 
-![Command-line output](shors-algorithm-project/Command-lineoutput1.jpeg)
+![Command-line output](shors-algorithm-project/results/Command-lineoutput1.jpeg)
 
 </details>
 
